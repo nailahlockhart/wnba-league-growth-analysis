@@ -96,7 +96,7 @@ The five established franchises with the highest average attendance growth betwe
 | Los Angeles Sparks | 128.54% |
 | Dallas Wings | 102.18% |
 
-All 12 original franchises experienced positive average attendance growth during the study period.
+All 12 franchises active in 2022 experienced positive average attendance growth during the study period.
 
 ### 4. Indiana Fever Case Study
 
